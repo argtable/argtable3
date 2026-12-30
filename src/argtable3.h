@@ -61,9 +61,9 @@ extern "C" {
  * generate detailed error messages for the user.
  */
 enum {
-    ARG_ELIMIT = 1, /**< Too many occurrences of an option or argument */
+    ARG_ELIMIT = 1, /**< Too many errors to fit in the error table */
     ARG_EMALLOC,    /**< Memory allocation failure */
-    ARG_ENOMATCH,   /**< Argument value does not match the expected format or pattern */
+    ARG_ENOMATCH,   /**< Unexpected, unconsumed positional argument */
     ARG_ELONGOPT,   /**< Unknown or invalid long option encountered */
     ARG_EMISSARG    /**< Missing required argument value */
 };
